@@ -1,6 +1,6 @@
 ## Introduction to the virtual multiplex registration wiki
 
-This is an open source tool for fusion and registration for the volumetric images of light-sheet microscopy as seen in “Chemical Landscape for human cell atlas” Murakami et al., 2017.
+This is an open source tool for fusion and registration of the 3D whole-brain multicolor images as seen in “Chemical Landscape for human cell atlas” Murakami et al., 2017.
 
 The pipeline consists of following three procedures
 
@@ -8,6 +8,9 @@ The pipeline consists of following three procedures
 2. The intensity-based image registration to the standard image with structure images.
 3. Transformation of the signal of the interest images into the space of standard image.
 
+This tool is aimed to map the multiple brains with various fluorescent labels onto the single standard brain.
+The implementation was designed to be memory efficient as far as possible.
+The algorithm was developed by Tatsuya C. Murakami. Please refer the original paper "Chemical Landscape for human cell atlas" for the experimental schema.
 
 ## Requirements of software
 Our MATLAB codes require following toolboxes and library.
@@ -26,4 +29,8 @@ For help with a specific software, please refer to the software's wabsite.
 
 ## Requirements for the folder structures
 
+## Authorship
+"Chemical Landscape"
 
+
+Tatsuya C. Murakami, Kazuki Tainaka
