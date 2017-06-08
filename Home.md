@@ -9,11 +9,21 @@ The pipeline consists of following three procedures
 3. Transformation of the signal of the interest images into the space of standard image.
 
 
-## Requirements
-Our MATLAB programs require following toolboxes 
+## Requirements of software
+Our MATLAB codes require following toolboxes and library.
 
 1. Image Processing Toolbox
 2. Parallel Computing Toolbox
-  
-We assume that the required software (ANTS)
+3. Tools for NIfTI and ANALYZE image (https://jp.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image)
+
+In addition, external software 
+
+1. TeraStitcher (for fusion, Bria and Iannello, 2012)
+2. ANTS (for registration, Avants et al., 2011)
+
+is required to be installed. Please make sure your PATHs are correctly set!!
+For help with a specific software, please refer to the software's wabsite.
+
+## Requirements for the folder structures
+
 
