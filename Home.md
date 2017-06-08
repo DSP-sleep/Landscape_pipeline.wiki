@@ -13,7 +13,7 @@ The implementation was designed to be memory efficient as far as possible.
 The algorithm was developed by Tatsuya C. Murakami. Please refer the original paper "Chemical Landscape for human cell atlas" for the experimental schema.
 
 ## Requirements of software
-Our MATLAB codes require following toolboxes and library.
+The tool requires following MATLAB toolboxes and library.
 
 1. Image Processing Toolbox
 2. Parallel Computing Toolbox
@@ -26,6 +26,9 @@ In addition, external software
 
 is required to be installed. Please make sure your PATHs are correctly set!!
 For help with a specific software, please refer to the software's website.
+
+The tool is written in MATLAB. It has only been tested on Linux (CENTOS 7) environment.
+
 
 ## Requirements for the folder structures
 
