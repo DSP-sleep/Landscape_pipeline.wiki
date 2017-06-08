@@ -31,7 +31,7 @@ The tool is written in MATLAB. It has only been tested on Linux (CENTOS 7) envir
 
 
 ## Requirements for the folder structures
-
+![illust](https://user-images.githubusercontent.com/22761361/26918937-d84930d2-4c6e-11e7-9c9b-2f4c775df435.png)
 
 ## Authorship
 "Chemical Landscape"
