@@ -25,7 +25,7 @@ In addition, external software
 2. ANTS (for registration, Avants et al., 2011)
 
 is required to be installed. Please make sure your PATHs are correctly set!!
-For help with a specific software, please refer to the software's wabsite.
+For help with a specific software, please refer to the software's website.
 
 ## Requirements for the folder structures
 
