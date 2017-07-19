@@ -1,6 +1,6 @@
 ## Introduction to the virtual multiplex registration wiki
 
-This is an open source tool for fusion and registration of the 3D whole-brain multicolor images as seen in “Chemical Landscape for human cell atlas” Tainaka et al., 2017.
+This is an open source tool for fusion and registration of the 3D whole-brain multicolor images as seen in “CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas” Tainaka et al., 2017.
 
 The pipeline consists of following three procedures
 
@@ -34,7 +34,6 @@ The tool is written in MATLAB. It has only been tested on Linux (CENTOS 7) envir
 ![illust](https://user-images.githubusercontent.com/22761361/26918937-d84930d2-4c6e-11e7-9c9b-2f4c775df435.png)
 
 ## Authorship
-"Chemical Landscape"
+"CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas"
 
-
-Kazuki Tainaka, Tatsuya C. Murakami
+Tainaka et al., 2017.
