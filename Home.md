@@ -10,7 +10,7 @@ The pipeline consists of following three procedures
 
 This tool is aimed to map the multiple brains with various fluorescent labels onto the single standard brain.
 The implementation was designed to be memory efficient as far as possible.
-The algorithm was developed by Tatsuya C. Murakami. Please refer the original paper "Chemical Landscape for human cell atlas" for the experimental schema.
+The algorithm was developed by Tatsuya C. Murakami. Please refer the original paper "CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas" for the experimental schema.
 
 ## Requirements of software
 The tool requires following MATLAB toolboxes and library.
