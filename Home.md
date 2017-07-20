@@ -21,8 +21,7 @@ The tool requires following MATLAB toolboxes and library.
 
 In addition, external software 
 
-1. TeraStitcher (for fusion, Bria and Iannello, 2012)
-2. ANTS (for registration, Avants et al., 2011)
+ANTS (for registration, Avants et al., 2011)
 
 is required to be installed. Please make sure your PATHs are correctly set!!
 For help with a specific software, please refer to the software's website.
