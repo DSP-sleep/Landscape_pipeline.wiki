@@ -2,7 +2,7 @@
 
 This is an open source tool for fusion and registration of the 3D whole-brain multicolor images as seen in “CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas” Tainaka et al., 2017.
 
-The pipeline consists of following three procedures
+The pipeline consists of following three steps
 
 1. The image fusion of multiple focus shift images, and the fusion of left arm and right arm images.
 2. The intensity-based image registration to the standard image with structure images.
