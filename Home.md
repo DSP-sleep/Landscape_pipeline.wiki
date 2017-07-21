@@ -35,5 +35,4 @@ The tool is written in MATLAB. It has only been tested on Linux (CENTOS 7) envir
 ## Authorship
 "CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas"
 
-Kazuki Tainaka*, Tatsuya C. Murakami*, Etsuo A. Susaki, Chika Shimizu, Rie Saito, Kei Takahashi, Akiko Hayashi-Takagi, Hiroshi Sekiya, Yasunobu Arima, Satoshi Nojima, Masako Ikemura, Tetsuo Ushiku, Yoshihiro Shimizu, Masaaki Murakami, Kenji F. Tanaka, Masamitsu Iino, Haruo Kasai, Toshikuni Sasaoka, Kazuto Kobayashi, Kohei Miyazono, Eiichi Morii, Tadashi Isa, Masashi Fukuyama, Akiyoshi Kakita and Hiroki R. Ueda
-* co-first author
+Kazuki Tainaka*, Tatsuya C. Murakami*, Etsuo A. Susaki, Chika Shimizu, Rie Saito, Kei Takahashi, Akiko Hayashi-Takagi, Hiroshi Sekiya, Yasunobu Arima, Satoshi Nojima, Masako Ikemura, Tetsuo Ushiku, Yoshihiro Shimizu, Masaaki Murakami, Kenji F. Tanaka, Masamitsu Iino, Haruo Kasai, Toshikuni Sasaoka, Kazuto Kobayashi, Kohei Miyazono, Eiichi Morii, Tadashi Isa, Masashi Fukuyama, Akiyoshi Kakita and Hiroki R. Ueda (* co-first author)
