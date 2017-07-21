@@ -4,9 +4,9 @@ This is an open source tool for fusion and registration of the 3D whole-brain mu
 
 The pipeline consists of following three steps
 
-1. The image fusion of multiple focus shift images, and the fusion of left arm and right arm images.
-2. The intensity-based image registration to the standard image with structure images.
-3. Transformation of the signal of the interest images into the space of standard image.
+Step1. The image fusion of multiple focus shift images, and the fusion of left arm and right arm images.
+Step2. The intensity-based image registration to the standard image with structure images.
+Step3. Transformation of the signal of the interest images into the space of standard image.
 
 This tool is aimed to map the multiple brains with various fluorescent labels onto the single standard brain.
 The implementation was designed to be memory efficient as far as possible.
