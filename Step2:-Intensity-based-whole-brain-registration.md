@@ -1,4 +1,4 @@
-## Image registration
+## Image registration of LSFM whole-brain data
 
 In our previous study, we demonstrated whole-brain registration followed by analysis of neural activities induced by environmental stimulation (Susaki et al., Cell, 2014). As shown below, the registration process in this step is also based on the same strategy as Cell paper.
 
