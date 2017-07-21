@@ -24,9 +24,9 @@ In addition, external software
 ANTS (for registration, Avants et al., 2011)
 
 is required to be installed. Please make sure your PATHs are correctly set!!
-For help with a specific software, please refer to the software's website.
+For help with the external MATLAB library and software, please refer to the software's websites.
 
-The tool is written in MATLAB. It has only been tested on Linux (CENTOS 7) environment.
+All codes are written in MATLAB. It has only been tested on Linux (CENTOS 7) environment.
 
 
 ## Requirements for the folder structures
