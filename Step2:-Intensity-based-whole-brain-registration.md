@@ -8,7 +8,7 @@ The registration strategy:
 * Intensity-based registration of downsampled image against a representative brain.
 * Image transformation of the stack image of nuclei and fluorescent labels of your interests. (Step3)
 
-Originally, downsampling was performed to avoid memory overflow during the registration process, but we found the higher resolution did not always mean the better result.
+Originally, downsampling was performed to avoid memory overflow during the registration process, but we found the higher resolution did not always end in the better result.
 
 This can be explained by the intuition that individual differences are large when observed in micro-scale (e.g. celllular position, shape of blood vessel) but small when observed in macro-scale (e.g. shape of hippocampus, alignment of cortical layer in cerebrum).
 
