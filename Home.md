@@ -21,7 +21,7 @@ The tool requires following MATLAB toolboxes and library.
 
 In addition, external software 
 
-ANTS (http://stnava.github.io/ANTs/, for registration)
+ANTs (http://stnava.github.io/ANTs/, for registration)
 
 is required to be installed. Please make sure your PATHs are correctly set!!
 For help with the external MATLAB library and software, please refer to the software's websites.
