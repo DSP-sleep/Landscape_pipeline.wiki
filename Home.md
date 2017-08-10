@@ -32,6 +32,9 @@ All codes are written in MATLAB. It has only been tested on Linux (CENTOS 7) env
 ## Requirements for the folder structures
 ![illust](https://user-images.githubusercontent.com/22761361/26918937-d84930d2-4c6e-11e7-9c9b-2f4c775df435.png)
 
+## Overview of software
+![illust2](https://user-images.githubusercontent.com/22761361/29149902-1bf06b92-7db2-11e7-9e48-635090cb5d3f.png)
+
 ## Authorship
 "CUBIC Chemical Landscape: Tissue-clearing Chemical Toolbox Toward Human Cell Atlas"
 
