@@ -13,8 +13,6 @@ We also note that the higher resolution did not always end in the better registr
 
 This can be explained by the intuition that individual differences are large when observed in micro-scale (e.g. celllular position, shape of blood vessel) but small when observed in macro-scale (e.g. shape of hippocampus, alignment of cortical layer in cerebrum).
 
-Therefore, we designed our code so that users can easily define the ratio of downsampling.
-
 For the registration, advanced normalization tools (ANTS, Avants et al., 2011) is used, which have proved successful in resolving a number of image registration issues (Murphy et al., IEEE Trans. Med. Imaging, 30, 2011). 
 
 In this step, the affine matrix and the deformation fields are produced, which are necessary to transform the stack image in Step3.
